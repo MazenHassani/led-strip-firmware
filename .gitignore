@@ -1,0 +1,7 @@
+# Atmel Studio build artifacts
+*.atsuo
+*.componentinfo.xml
+Debug/
+Release/
+*.cproj.bak
+*.hex
